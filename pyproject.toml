@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuacagempa"
+dynamic = ["version"]
+description = "Klien Python tidak resmi untuk Data Terbuka BMKG: gempa bumi dan prakiraan cuaca Indonesia"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aria Hadid" }]
+keywords = ["bmkg", "gempa", "cuaca", "indonesia", "earthquake", "weather", "open-data"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Natural Language :: Indonesian",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ariahadid/cuacagempa"
+Issues = "https://github.com/ariahadid/cuacagempa/issues"
+Changelog = "https://github.com/ariahadid/cuacagempa/blob/main/CHANGELOG.md"
+
+[project.scripts]
+cuacagempa = "cuacagempa.__main__:main"
+
+[dependency-groups]
+dev = ["mypy", "pytest", "ruff"]
+
+[tool.setuptools.dynamic]
+version = { attr = "cuacagempa.__version__" }
+
+[tool.setuptools.package-data]
+cuacagempa = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-m 'not live' --strict-markers"
+markers = ["live: menghubungi API BMKG yang asli"]
+
+[tool.ruff]
+line-length = 99
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+mypy_path = "src"

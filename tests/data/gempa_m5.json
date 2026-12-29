@@ -1,0 +1,5 @@
+{"Infogempa":{"gempa":[
+{"Tanggal":"27 Des 2026","Jam":"11:03:09 WIB","DateTime":"2026-12-27T04:03:09+00:00","Coordinates":"-3.12,127.17","Lintang":"3.12 LS","Bujur":"127.17 BT","Magnitude":"5.2","Kedalaman":"10 km","Wilayah":"17 km TimurLaut BURU-MALUKU","Potensi":"Tidak berpotensi tsunami"},
+{"Tanggal":"27 Des 2026","Jam":"09:30:33 WIB","DateTime":"2026-12-27T02:30:33+00:00","Coordinates":"5.17,126.48","Lintang":"5.17 LU","Bujur":"126.48 BT","Magnitude":"5.4","Kedalaman":"10 km","Wilayah":"80 km BaratLaut PULAUKARATUNG-SULUT","Potensi":"Tidak berpotensi tsunami"},
+{"Tanggal":"18 Des 2026","Jam":"14:06:49 WIB","DateTime":"2026-12-18T07:06:49+00:00","Coordinates":"-9.74,121.39","Lintang":"9.74 LS","Bujur":"121.39 BT","Magnitude":"6.8","Kedalaman":"98 km","Wilayah":"102 km BaratLaut SABURAIJUA-NTT","Potensi":"Tidak berpotensi tsunami"}
+]}}
